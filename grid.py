@@ -118,9 +118,17 @@ def build_grid(candidates, quota, *, seed=0, time_limit=5.0, headline_count=None
         choices = [(a, t) for (a, t), c in pool.items() if a not in used and remaining[t]
                    and (slots is None or slots[c["in_headline"]])
                    and (can_add is None or can_add(c, selected))]
+        if slots is not None:
+            # A surplus in one topic cannot fill another topic's quota.
+            available = Counter((t, pool[a, t]["in_headline"]) for a, t in choices)
+            for kind, needed in slots.items():
+                if sum(min(n, available[t, kind]) for t, n in remaining.items()) < needed:
+                    return None
         rng.shuffle(choices)
         if len(placed) >= 4:
             choices.sort(key=lambda pair: len(pair[0]))
+        if slots is not None:
+            choices.sort(key=lambda pair: available[pair[1], pool[pair]["in_headline"]])
         for answer, topic in choices:
             for start in _placements(board, answer):
                 if time.monotonic() >= deadline:

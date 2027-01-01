@@ -3,4 +3,6 @@
 __pycache__/
 data/news/
 data/creator/
+data/played/
+data/training/
 logs/

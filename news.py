@@ -6,7 +6,7 @@ import os
 import re
 import sys
 from collections import Counter
-from datetime import date, datetime
+from datetime import date, datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from http.client import HTTPException
 from io import BytesIO
@@ -20,6 +20,7 @@ from dotenv import load_dotenv
 
 ROOT = Path(__file__).resolve().parent
 CACHE = ROOT / "data" / "news"
+IST = timezone(timedelta(hours=5, minutes=30))
 SECTIONS = {
     "sports": ["sports"],
     "entertainment": ["entertainment"],
@@ -46,14 +47,15 @@ def download(url):
 
 
 def published_day(value):
-    # Keep the publisher's calendar day, even near midnight.
+    """Use IST only when the publication timestamp specifies its timezone."""
     try:
-        return datetime.fromisoformat(value).date()
-    except ValueError:
         try:
-            return parsedate_to_datetime(value).date()
-        except (ValueError, OverflowError):
-            return None
+            stamp = datetime.fromisoformat(value)
+        except ValueError:
+            stamp = parsedate_to_datetime(value)
+        return stamp.astimezone(IST).date() if stamp.tzinfo else None
+    except (TypeError, ValueError, OverflowError):
+        return None
 
 
 def normalize(text):

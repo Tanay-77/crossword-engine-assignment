@@ -23,6 +23,11 @@ def rss(*items):
 
 
 class NewsTests(unittest.TestCase):
+    def test_ist_midnight(self):
+        self.assertEqual(str(news.published_day("2026-12-30T18:29:59Z")), DAY)
+        self.assertEqual(str(news.published_day("Wed, 30 Dec 2026 18:30:00 +0000")), "2026-12-31")
+        self.assertIsNone(news.published_day("2026-12-30T23:00:00"))
+
     def setUp(self):
         self.cache = news.ROOT / f"test-news-{uuid4()}"
         self.addCleanup(lambda: self.cache.exists() and self.cache.rmdir())

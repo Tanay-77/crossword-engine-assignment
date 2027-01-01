@@ -20,6 +20,24 @@ ROW = dict(answer="MEDAL", clue="Prize", topic="sports", url=URL, is_name=False)
 
 
 class CreatorTests(unittest.TestCase):
+    def test_review_requires_varied_clues(self):
+        words = [dict(ROW, id="1A", source=ARTICLE),
+                 dict(ROW, answer="CUP", id="2D", source=ARTICLE)]
+        replies = [{"1A": "A prize", "2D": "A prize"},
+                   {"1A": "Podium prize", "2D": "Trophy with handles"},
+                   {"1A": "Podium prize", "2D": "Which trophy has handles?"}]
+        with patch.object(llm, "ask_json", side_effect=replies) as ask:
+            creator.review_clues(words, {URL: ARTICLE}, creator.read_playbook())
+            self.assertEqual(ask.call_count, 3)
+
+    def test_no_blanks(self):
+        for clue in ("The ___ winner", "Fill in the blank", "The ... winner", "Who won [ ]?"):
+            self.assertFalse(creator.valid_clue("CUP", clue))
+        words = [dict(ROW, id="1A", source=ARTICLE)]
+        with patch.object(llm, "ask_json", side_effect=[{"1A":"Gold ___"}, {"1A":"Podium prize"}]):
+            creator.review_clues(words, {URL: ARTICLE}, creator.read_playbook())
+        self.assertEqual(words[0]["clue"], "Podium prize")
+
     def test_rejections(self):
         bad = [None, {}, dict(ROW, is_name="false"), dict(ROW, url=URL + "/fake"), dict(ROW, topic="other"),
                dict(ROW, answer="ART"), dict(ROW, answer="OTHER"),
@@ -56,7 +74,8 @@ class CreatorTests(unittest.TestCase):
         def respond(model, prompt, schema):
             if schema["type"] == "array":
                 return rows
-            return {key: "Reviewed fixture" for key in schema["required"]}
+            return {key: f"Reviewed fixture {key}" + ("?" if i % 2 else "")
+                    for i, key in enumerate(schema["required"])}
 
         with patch.object(creator, "read_playbook", return_value=book), \
              patch.object(Path, "read_text", return_value=json.dumps(articles)), \
@@ -79,7 +98,7 @@ class CreatorTests(unittest.TestCase):
         self.assertEqual(len(set(urls)), 8)
         self.assertLessEqual(sum(r["is_name"] for r in rows if r["url"] in urls), 3)
         for w in puzzle["words"]:
-            self.assertEqual(w["clue"], "Reviewed fixture")
+            self.assertTrue(w["clue"].startswith("Reviewed fixture"))
             self.assertNotIn("is_name", w)
             self.assertNotIn("in_headline", w)
             i = int(w["source"]["url"][len(URL):])
