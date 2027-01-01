@@ -1,6 +1,7 @@
 {
   "topic_quota": {"sports": 2, "entertainment": 3, "current_affairs": 3, "other": 0},
   "headline_share": 0.625,
+  "max_names": 3,
   "clue_directness": 3,
   "answer_familiarity": 4,
   "candidate_count": 30,

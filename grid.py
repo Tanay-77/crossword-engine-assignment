@@ -66,13 +66,15 @@ def _format(board, placed):
     return {"grid": grid, "words": words}
 
 
-def build_grid(candidates, quota, *, seed=0, time_limit=5.0, headline_count=None):
+def build_grid(candidates, quota, *, seed=0, time_limit=5.0, headline_count=None,
+               can_add=None):
     """Return the grid and words fields, preserving candidate metadata.
 
     Candidates are dicts with answer and topic. Quotas are exact, omitted
     topics count as zero. Invalid inputs raise ValueError. An impossible
     layout or expired time limit (seconds) raises GridError. If headline_count
-    is set, candidates must include a boolean in_headline.
+    is set, candidates must include a boolean in_headline. Optional
+    can_add(candidate, selected) checks additional constraints during search.
     """
     if not math.isfinite(time_limit) or time_limit < 0:
         raise ValueError("time_limit must be finite and nonnegative")
@@ -112,8 +114,10 @@ def build_grid(candidates, quota, *, seed=0, time_limit=5.0, headline_count=None
         if len(placed) == WORDS:
             return _format(board, placed)
 
+        selected = [c for _, c in placed]
         choices = [(a, t) for (a, t), c in pool.items() if a not in used and remaining[t]
-                   and (slots is None or slots[c["in_headline"]])]
+                   and (slots is None or slots[c["in_headline"]])
+                   and (can_add is None or can_add(c, selected))]
         rng.shuffle(choices)
         if len(placed) >= 4:
             choices.sort(key=lambda pair: len(pair[0]))
