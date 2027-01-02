@@ -19,13 +19,17 @@ On December 26, the current affairs reader rose from 2 to 5 and entertainment fr
 
 The analyser saw the puzzle, headline or body labels and play history. When only one reader missed the target, it shifted a topic slot. When several scored too high, it could make clues less direct. Across five training days, penalties were 2, 1, 1, 0 and 1. Directness fell from 3 to 1 out of 5. The sports, entertainment and current affairs split changed from 2/3/3 to 2/1/5. Both settings stayed fixed during evaluation.
 
-## Design choices and trade-offs
+## What I chose and what I rejected
 
-Gemini 3.1 Flash-Lite handled candidate generation, clue review and guessing through one logged interface. I used Python backtracking for the grid so crossings and connectivity could be checked exactly. I chose one play per reader after earlier repeats gave identical counts. That saved quota but left run-to-run variation unmeasured.
+I used Gemini 3.1 Flash-Lite to suggest answers, review clues and play. I chose Python backtracking over letting the model draw the grid because code can check every crossing and connection exactly. I ruled out editing clues by hand because the creator had to improve on its own.
 
-## What the reader simulation misses
+## Where the player falls short
 
-Each reader sees every headline and full articles in one topic. It gets one guess per clue and instant confirmation of correct letters. People can revisit a guess, misremember a headline or leave an error in the grid. The same model writes and solves clues, so shared phrasing may make a puzzle easier for it.
+In the December 26 final puzzle, both the entertainment and current affairs readers guessed DECEMBER for 7 Across. It has eight letters, but the slot has seven. A person would usually count the boxes first. The answer was HOLIDAY. It also gets one guess per clue, can't go back to fix one, and uses the same model that wrote the clues, which may make them easier for it.
+
+## When the analyser should have stopped
+
+In Round 4, all three readers solved 6 of 8. The penalty was already zero, yet the analyser lowered clue directness from 2 to 1 to aim for the middle of the range. I would keep the settings unchanged whenever all three readers hit the target.
 
 ## Would a person enjoy it?
 
