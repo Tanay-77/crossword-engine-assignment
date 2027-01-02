@@ -12,7 +12,7 @@ Across three unseen dates, the penalty fell from **5 to 3**. Both versions hit t
 | Dec 26, 2026 | 4 | 1 |
 | Jan 1, 2027 | 1 | 2 |
 
-[Final puzzles](submission/) | [One-page report](submission/report.pdf) | [Training log](submission/improvement_log.md) | [All scores](evaluation_results.json)
+[Final puzzles](submission/) | [One-page report](submission/report.pdf) | [Training log](submission/improvement_log.md) | [All scores](docs/evaluation_results.json) | [Report text](docs/report.md)
 
 ## Check the puzzles
 

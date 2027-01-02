@@ -10,7 +10,7 @@ import creator
 import llm
 from check_puzzle import LIMIT, check
 from grid import GridError
-from test_grid import CANDIDATES, QUOTA
+from tests.test_grid import CANDIDATES, QUOTA
 
 DAY = "2026-12-30"
 URL = "https://example.org/story"

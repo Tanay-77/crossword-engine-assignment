@@ -15,7 +15,7 @@ def state(call):
 
 class PlayerTests(unittest.TestCase):
     def setUp(self):
-        self.puzzle = json.loads((player.ROOT / "sample_puzzle.json").read_text(encoding="utf-8"))
+        self.puzzle = json.loads(Path(__file__).with_name("sample_puzzle.json").read_text(encoding="utf-8"))
         self.articles = [dict(headline=f"H{i}", body=f"BODY{i}", url="hidden",
                               topic=topic, published_date=self.puzzle["news_date"])
                          for i, topic in enumerate(["sports", "entertainment", "current_affairs",

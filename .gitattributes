@@ -3,6 +3,7 @@
 *.pdf binary
 *.zip binary
 /*.py -text
+/tests/*.py -text
 /requirements.txt -text
 /playbook.json -text
 /frozen/** -text

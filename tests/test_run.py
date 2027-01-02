@@ -14,7 +14,7 @@ from check_puzzle import LIMIT
 class TrainingTests(unittest.TestCase):
     def setUp(self):
         self.book = run.creator.read_playbook()
-        self.sample = json.loads((run.ROOT / "sample_puzzle.json").read_text(encoding="utf-8"))
+        self.sample = json.loads(Path(__file__).with_name("sample_puzzle.json").read_text(encoding="utf-8"))
         self.locations = {w["id"]: "headline" for w in self.sample["words"]}
         self.locations["1D"] = "body_only"
         self.root = run.ROOT / ("test-run-" + uuid4().hex)
