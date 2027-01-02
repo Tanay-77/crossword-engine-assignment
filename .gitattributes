@@ -8,3 +8,4 @@
 /playbook.json -text
 /frozen/** -text
 /submission/** -text
+/results/** -text

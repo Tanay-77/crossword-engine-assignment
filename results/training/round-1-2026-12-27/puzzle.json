@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "news-2026-12-27",
+  "news_date": "2026-12-27",
+  "grid": [
+    "TIE#V####",
+    "##P#E####",
+    "##I#S####",
+    "##CUTS###",
+    "#####P###",
+    "###D#R###",
+    "###AXE###",
+    "SEAT#E###",
+    "###A#####"
+  ],
+  "words": [
+    {
+      "answer": "TIE",
+      "clue": "Six-way deadlock for the leaders of the Istanbul rapid tournament",
+      "topic": "sports",
+      "source": {
+        "title": "Carlsen, Caruana, Arjun, Pragg… and a 15-year-old IM rated 300 points lower: A 6-way tie at top",
+        "url": "https://indianexpress.com/article/sports/chess/magnus-carlsen-arjun-erigaisi-praggnanandhaa-6-way-tie-world-rapid-11023241/",
+        "published_date": "2026-12-27"
+      },
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1
+    },
+    {
+      "answer": "EPIC",
+      "clue": "Genre of a film portraying a legendary tale",
+      "topic": "entertainment",
+      "source": {
+        "title": "Vidyut Jammwal says ‘Kalyug is still here’ after high praise for Yash’s Ravana in Ramayana",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/vidyut-jammwal-says-kalyug-is-still-here-after-high-praise-for-yashs-ravana-in-ramayana-11022610/",
+        "published_date": "2026-12-27"
+      },
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3
+    },
+    {
+      "answer": "VEST",
+      "clue": "Sleeveless garment worn by the actor for a photoshoot",
+      "topic": "entertainment",
+      "source": {
+        "title": "Salman Khan cuts birthday cake with Monster makers; Nayanthara calls him her ‘favourite human’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/salman-khan-cuts-birthday-cake-with-monster-makers-nayanthara-favourite-human-11022879/",
+        "published_date": "2026-12-27"
+      },
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 5
+    },
+    {
+      "answer": "CUTS",
+      "clue": "Modifications or removals made to the movie footage",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Nearly 20% films undergo post-certification modifications’: CBFC chief after King row",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/nearly-20-films-undergo-post-certification-modifications-cbfc-chief-after-king-row-11022738/",
+        "published_date": "2026-12-27"
+      },
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 3
+    },
+    {
+      "answer": "SPREE",
+      "clue": "ECB chief questions PSL's extravagant player spending",
+      "topic": "sports",
+      "source": {
+        "title": "‘No idea how Pakistan is funding that’: ECB chief on PSL’s spending spree",
+        "url": "https://indianexpress.com/article/sports/cricket/psl-spending-spree-ecb-chief-richard-gould-ipl-pakistan-india-11022843/",
+        "published_date": "2026-12-27"
+      },
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 6
+    },
+    {
+      "answer": "DATA",
+      "clue": "Information exposed by a suspected AI hack",
+      "topic": "current_affairs",
+      "source": {
+        "title": "South Korea says suspected AI hack exposes data of 860,000 travellers",
+        "url": "https://indianexpress.com/article/technology/tech-news-technology/south-korea-says-suspected-ai-hack-exposes-data-of-860000-travellers-11022521/",
+        "published_date": "2026-12-27"
+      },
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 4
+    },
+    {
+      "answer": "AXE",
+      "clue": "Tool of removal for Navjot Sidhu's position",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Inside Congress’s first Punjab list: Navjot Sidhu getting axe to missing Pargat Singh, Partap Bajwa",
+        "url": "https://indianexpress.com/article/political-pulse/congress-first-punjab-list-navjot-sidhu-getting-axe-missing-pargat-singh-partap-bajwa-11022156/",
+        "published_date": "2026-12-27"
+      },
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 4
+    },
+    {
+      "answer": "SEAT",
+      "clue": "One piece of electoral turf AAP captured",
+      "topic": "current_affairs",
+      "source": {
+        "title": "AAP wrests seat from Congress, adds intrigue to Chandigarh mayoral contest",
+        "url": "https://indianexpress.com/article/political-pulse/chandigarh-mc-mayor-race-polls-aap-ward-19-repoll-lalit-mohan-bjp-sad-11022975/",
+        "published_date": "2026-12-27"
+      },
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "TIE"
+        },
+        {
+          "word": "2D",
+          "guess": "EPIC"
+        },
+        {
+          "word": "3D",
+          "guess": "VEST"
+        },
+        {
+          "word": "4A",
+          "guess": "CUTS"
+        },
+        {
+          "word": "5D",
+          "guess": "FUNDS"
+        },
+        {
+          "word": "6D",
+          "guess": "DATA"
+        },
+        {
+          "word": "7A",
+          "guess": "AXE"
+        },
+        {
+          "word": "8A",
+          "guess": "SEAT"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "TIE"
+        },
+        {
+          "word": "8A",
+          "guess": "SEAT"
+        },
+        {
+          "word": "2D",
+          "guess": "EPIC"
+        },
+        {
+          "word": "3D",
+          "guess": "VEST"
+        },
+        {
+          "word": "4A",
+          "guess": "CUTS"
+        },
+        {
+          "word": "5D",
+          "guess": "MONEY"
+        },
+        {
+          "word": "6D",
+          "guess": "DATA"
+        },
+        {
+          "word": "7A",
+          "guess": "AXE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "WARD"
+        },
+        {
+          "word": "1A",
+          "guess": "TIE"
+        },
+        {
+          "word": "2D",
+          "guess": "EPIC"
+        },
+        {
+          "word": "3D",
+          "guess": "VEST"
+        },
+        {
+          "word": "4A",
+          "guess": "CUTS"
+        },
+        {
+          "word": "5D",
+          "guess": "MONEY"
+        },
+        {
+          "word": "6D",
+          "guess": "DATA"
+        },
+        {
+          "word": "7A",
+          "guess": "AXE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

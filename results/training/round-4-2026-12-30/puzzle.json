@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "news-2026-12-30",
+  "news_date": "2026-12-30",
+  "grid": [
+    "##CYBER#D",
+    "##O#####I",
+    "STUMP###V",
+    "##C#####O",
+    "#CHIPS##R",
+    "####O###C",
+    "###CLAUDE",
+    "####L####",
+    "##TESTING"
+  ],
+  "words": [
+    {
+      "answer": "CYBER",
+      "clue": "Threats posing fresh risks to financial stability",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Cyber threats, AI-driven attacks pose fresh risks to financial stability: RBI",
+        "url": "https://indianexpress.com/article/business/cyber-threats-ai-driven-attacks-pose-fresh-risks-to-financial-stability-rbi-11027317/",
+        "published_date": "2026-12-30"
+      },
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3
+    },
+    {
+      "answer": "COUCH",
+      "clue": "Place where superstars grace their presence on chat shows",
+      "topic": "entertainment",
+      "source": {
+        "title": "Koffee With Karan’s Koffee Awards: Shah Rukh Khan wins despite being a no-show",
+        "url": "https://indianexpress.com/article/entertainment/web-series/koffee-with-karan-koffee-awards-winners-list-shah-rukh-khan-ravi-kishan-ibrahim-ali-khan-kareena-kapoor-11027359/",
+        "published_date": "2026-12-30"
+      },
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3
+    },
+    {
+      "answer": "DIVORCE",
+      "clue": "Announced separation by a filmmaker and his wife",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dhanush’s brother Selvaraghavan announces divorce from second wife Gitanjali",
+        "url": "https://indianexpress.com/article/entertainment/tamil/dhanushs-brother-selvaraghavan-announces-divorce-from-second-wife-gitanjali-after-15-years-11027015/",
+        "published_date": "2026-12-30"
+      },
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9
+    },
+    {
+      "answer": "STUMP",
+      "clue": "A wooden cricket piece carried to the airport",
+      "topic": "sports",
+      "source": {
+        "title": "SK Bansal, applauded on the flight home after umpiring in 2001 Kolkata Test, dies aged 86",
+        "url": "https://indianexpress.com/article/sports/cricket/sk-bansal-umpire-dies-aged-86-2001-eden-gardens-kolkata-india-australia-test-11026647/",
+        "published_date": "2026-12-30"
+      },
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 1
+    },
+    {
+      "answer": "CHIPS",
+      "clue": "Hardware components facing new export restrictions to China",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation",
+        "url": "https://indianexpress.com/article/technology/tech-news-technology/musk-altman-among-ai-bosses-to-face-us-congress-as-democrats-seek-regulation-11026439/",
+        "published_date": "2026-12-30"
+      },
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 2
+    },
+    {
+      "answer": "POLLS",
+      "clue": "SP seat sharing struggle with Congress in UP",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘A joke’: Congress leaders dismiss Samajwadi Party’s offer of 44 seats for UP polls",
+        "url": "https://indianexpress.com/article/political-pulse/up-alliance-on-brink-samajwadi-party-offers-50-seats-congress-rejects-akhilesh-yadav-priyanka-gandhi-talks-11027242/",
+        "published_date": "2026-12-30"
+      },
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 5
+    },
+    {
+      "answer": "CLAUDE",
+      "clue": "AI model that updated its data retention policy",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Anthropic drops zero-data retention guarantee for select Claude users: Report",
+        "url": "https://indianexpress.com/article/technology/artificial-intelligence/anthropic-claude-data-retention-policy-update-report-11027123/",
+        "published_date": "2026-12-30"
+      },
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 4
+    },
+    {
+      "answer": "TESTING",
+      "clue": "Area hosting vulnerable Gemini AI software",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Hackers break into Google Gemini’s AI testing environment: Here’s what they stole",
+        "url": "https://indianexpress.com/article/technology/tech-news-technology/google-breach-gemini-ai-models-what-hackers-stole-11026557/",
+        "published_date": "2026-12-30"
+      },
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 3
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "CYBER"
+        },
+        {
+          "word": "1D",
+          "guess": "COUCH"
+        },
+        {
+          "word": "2D",
+          "guess": "DIVORCE"
+        },
+        {
+          "word": "3A",
+          "guess": "STUMP"
+        },
+        {
+          "word": "4A",
+          "guess": "CHIPS"
+        },
+        {
+          "word": "5D",
+          "guess": "TENSE"
+        },
+        {
+          "word": "6A",
+          "guess": "CLAUDE"
+        },
+        {
+          "word": "7A",
+          "guess": "SANDBOX"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "CYBER"
+        },
+        {
+          "word": "1D",
+          "guess": "COUCH"
+        },
+        {
+          "word": "2D",
+          "guess": "DIVORCE"
+        },
+        {
+          "word": "3A",
+          "guess": "STUMP"
+        },
+        {
+          "word": "4A",
+          "guess": "CHIPS"
+        },
+        {
+          "word": "5D",
+          "guess": "TENSION"
+        },
+        {
+          "word": "6A",
+          "guess": "CLAUDE"
+        },
+        {
+          "word": "7A",
+          "guess": "SANDBOX"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "CYBER"
+        },
+        {
+          "word": "1D",
+          "guess": "COUCH"
+        },
+        {
+          "word": "2D",
+          "guess": "DIVORCE"
+        },
+        {
+          "word": "3A",
+          "guess": "STUMP"
+        },
+        {
+          "word": "4A",
+          "guess": "CHIPS"
+        },
+        {
+          "word": "5D",
+          "guess": "STALL"
+        },
+        {
+          "word": "6A",
+          "guess": "CLAUDE"
+        },
+        {
+          "word": "7A",
+          "guess": "TESTBED"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

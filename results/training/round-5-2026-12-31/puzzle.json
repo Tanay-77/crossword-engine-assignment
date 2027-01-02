@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "news-2026-12-31",
+  "news_date": "2026-12-31",
+  "grid": [
+    "########R",
+    "##D##K##I",
+    "##A#BATON",
+    "##T##N##G",
+    "BOAT#G###",
+    "###A#A###",
+    "BILLING##",
+    "###K#A###",
+    "#TEST####"
+  ],
+  "words": [
+    {
+      "answer": "RING",
+      "clue": "Jewel worn by the engaged television actor",
+      "topic": "entertainment",
+      "source": {
+        "title": "Anupamaa actor Paras Kalnawat gets engaged to Arunika Khanna, drops romantic photos: ‘Its done bro’",
+        "url": "https://indianexpress.com/article/entertainment/television/anupamaa-actor-paras-kalnawat-gets-engaged-to-arunika-khanna-11028622/",
+        "published_date": "2026-12-31"
+      },
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 9
+    },
+    {
+      "answer": "DATA",
+      "clue": "New MoSPI series revealing India’s revised economic growth stats",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India’s post-Covid economic recovery stronger than thought, new government data shows",
+        "url": "https://indianexpress.com/article/business/economy/govt-releases-gdp-back-series-fy22-and-fy23-saw-double-digit-growth-11028373/",
+        "published_date": "2026-12-31"
+      },
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 3
+    },
+    {
+      "answer": "KANGANA",
+      "clue": "Ranaut, the star attacking the filmmaker",
+      "topic": "entertainment",
+      "source": {
+        "title": "Kangana Ranaut calls Karan Johar ‘sore loser’; says he was ‘rattled’ after ‘movie mafia’ remark",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/kangana-ranaut-karan-johar-koffee-with-karan-nepotism-movie-mafia-fake-story-sore-loser-helpless-rattled-11027748/",
+        "published_date": "2026-12-31"
+      },
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 6
+    },
+    {
+      "answer": "BATON",
+      "clue": "Equipment used for hitting a ball",
+      "topic": "sports",
+      "source": {
+        "title": "‘I really like Shubman Gill as captain’: R Ashwin",
+        "url": "https://indianexpress.com/article/sports/cricket/r-ashwin-aakash-chopra-shubman-gill-test-captaincy-virat-kohli-comparison-11028550/",
+        "published_date": "2026-12-31"
+      },
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 5
+    },
+    {
+      "answer": "BOAT",
+      "clue": "Akhilesh uses this metaphor for political docking",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UP polls: Are Nishad Party’s seat ambitions driving it to fish in troubled waters?",
+        "url": "https://indianexpress.com/article/political-pulse/up-assembly-polls-nishad-party-seat-demand-nda-11027477/",
+        "published_date": "2026-12-31"
+      },
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1
+    },
+    {
+      "answer": "TALKS",
+      "clue": "Tricky NDA seat negotiations over UP constituencies",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Why NDA’s UP seat-sharing talks may be trickier than SP-Congress negotiations",
+        "url": "https://indianexpress.com/article/political-pulse/nda-uttar-pradesh-seat-sharing-rld-sbsp-apna-dal-nishad-party-2027-polls-11028176/",
+        "published_date": "2026-12-31"
+      },
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 4
+    },
+    {
+      "answer": "BILLING",
+      "clue": "Invoice records stolen by hackers from software",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Zoho says hackers accessed customer contact details and billing records in cyber attack",
+        "url": "https://indianexpress.com/article/technology/tech-news-technology/zoho-data-breach-hackers-customer-records-11027843/",
+        "published_date": "2026-12-31"
+      },
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1
+    },
+    {
+      "answer": "TEST",
+      "clue": "Critical bypoll hurdle for the Karnataka leader",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Why Shivakumar is wooing a small OBC group before his big bypoll test",
+        "url": "https://indianexpress.com/article/political-pulse/karnataka-hiriyur-bypoll-kadu-golla-dk-shivakumar-11027476/",
+        "published_date": "2026-12-31"
+      },
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "KANGANA"
+        },
+        {
+          "word": "4A",
+          "guess": "BATON"
+        },
+        {
+          "word": "1D",
+          "guess": "RING"
+        },
+        {
+          "word": "2D",
+          "guess": "DATA"
+        },
+        {
+          "word": "5A",
+          "guess": "FISH"
+        },
+        {
+          "word": "6D",
+          "guess": "TRICK"
+        },
+        {
+          "word": "7A",
+          "guess": "BILLING"
+        },
+        {
+          "word": "8A",
+          "guess": "TEST"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "KANGANA"
+        },
+        {
+          "word": "1D",
+          "guess": "RING"
+        },
+        {
+          "word": "2D",
+          "guess": "DATA"
+        },
+        {
+          "word": "4A",
+          "guess": "BATON"
+        },
+        {
+          "word": "5A",
+          "guess": "BOAT"
+        },
+        {
+          "word": "6D",
+          "guess": "TIGHT"
+        },
+        {
+          "word": "7A",
+          "guess": "BILLING"
+        },
+        {
+          "word": "8A",
+          "guess": "TEST"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "TEST"
+        },
+        {
+          "word": "1D",
+          "guess": "RING"
+        },
+        {
+          "word": "2D",
+          "guess": "BASE"
+        },
+        {
+          "word": "3D",
+          "guess": "KANGANA"
+        },
+        {
+          "word": "4A",
+          "guess": "BATON"
+        },
+        {
+          "word": "5A",
+          "guess": "BOAT"
+        },
+        {
+          "word": "6D",
+          "guess": "SEATS"
+        },
+        {
+          "word": "7A",
+          "guess": "BILLING"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

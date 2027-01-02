@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "news-2026-12-28",
+  "news_date": "2026-12-28",
+  "grid": [
+    "#GROWTH##",
+    "#####R###",
+    "CULT#U##F",
+    "###R#S##U",
+    "##CAPTAIN",
+    "###I####D",
+    "###L####S",
+    "CAKE#####",
+    "###RAPID#"
+  ],
+  "words": [
+    {
+      "answer": "GROWTH",
+      "clue": "Industry output rise statistic",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Industry growth slumps to 2.8% in November due to shift in festival calendar",
+        "url": "https://indianexpress.com/article/business/economy/industry-growth-slumps-to-2-8-in-november-due-to-shift-in-festival-calendar-11024440/",
+        "published_date": "2026-12-28"
+      },
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2
+    },
+    {
+      "answer": "TRUST",
+      "clue": "Charitable institution under scrutiny",
+      "topic": "current_affairs",
+      "source": {
+        "title": "End power struggle by January 15 or face action: Ultimatum to Tata Trusts",
+        "url": "https://indianexpress.com/article/business/maharashtra-charity-commissioner-ultimatum-tata-trusts-srtt-sdtt-january-15-settlement-11024582/",
+        "published_date": "2026-12-28"
+      },
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6
+    },
+    {
+      "answer": "CULT",
+      "clue": "Type of following for a film",
+      "topic": "entertainment",
+      "source": {
+        "title": "Siyad Koker’s ‘revenge’: How the producer made Malayalees applaud his flop Mohanlal film 24 years later",
+        "url": "https://indianexpress.com/article/entertainment/malayalam/siyad-koker-made-malayalees-applaud-flop-mohanlal-film-devadoothan-24-years-later-11023870/",
+        "published_date": "2026-12-28"
+      },
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 1
+    },
+    {
+      "answer": "TRAILER",
+      "clue": "Operation Tral action preview clip",
+      "topic": "entertainment",
+      "source": {
+        "title": "Operation Tral trailer: Jayasurya, Ritika Singh go off-book as NIA officers in new actioner",
+        "url": "https://indianexpress.com/article/entertainment/malayalam/operation-tral-trailer-jayasurya-ritika-singh-go-off-book-as-nia-officers-in-new-actioner-11024555/",
+        "published_date": "2026-12-28"
+      },
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 4
+    },
+    {
+      "answer": "FUNDS",
+      "clue": "Capital needed for salary payment",
+      "topic": "current_affairs",
+      "source": {
+        "title": "SpiceJet won’t shut down, Ajay Singh assures employees; says talks on with multiple investors",
+        "url": "https://indianexpress.com/article/business/aviation/spicejet-wont-shut-down-ajay-singh-assures-employees-says-talks-on-with-multiple-investors-11024215/",
+        "published_date": "2026-12-28"
+      },
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 9
+    },
+    {
+      "answer": "CAPTAIN",
+      "clue": "Leader of Bangladesh cricket team detained in Dhaka",
+      "topic": "sports",
+      "source": {
+        "title": "Former Bangladesh captain Mashrafe Mortaza, father arrested: Reports",
+        "url": "https://indianexpress.com/article/sports/cricket/former-bangladesh-captain-mashrafe-mortaza-father-arrested-reports-11024646/",
+        "published_date": "2026-12-28"
+      },
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 3
+    },
+    {
+      "answer": "CAKE",
+      "clue": "KBC milestone baked dessert",
+      "topic": "entertainment",
+      "source": {
+        "title": "KBC 18 completes 100 episodes, Amitabh Bachchan puzzled by celebrations: ‘Why the cake?",
+        "url": "https://indianexpress.com/article/entertainment/television/kaun-banega-crorepati-18-completes-100-episodes-amitabh-bachchan-puzzled-by-celebrations-11024438/",
+        "published_date": "2026-12-28"
+      },
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 1
+    },
+    {
+      "answer": "RAPID",
+      "clue": "Miracle tournament speed control title",
+      "topic": "sports",
+      "source": {
+        "title": "Miracle of Istanbul: 45th seed Pranav beats Pragg, ends Magnus Carlsen’s reign to become World Rapid Champion",
+        "url": "https://indianexpress.com/article/sports/chess/pranav-praggnanandhaa-magnus-carlsen-world-rapid-champion-11024700/",
+        "published_date": "2026-12-28"
+      },
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 4
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "GROWTH"
+        },
+        {
+          "word": "2D",
+          "guess": "TRUST"
+        },
+        {
+          "word": "3A",
+          "guess": "CULT"
+        },
+        {
+          "word": "4D",
+          "guess": "TRAILER"
+        },
+        {
+          "word": "5D",
+          "guess": "FUNDS"
+        },
+        {
+          "word": "6A",
+          "guess": "MORTAZA"
+        },
+        {
+          "word": "7A",
+          "guess": "CAKE"
+        },
+        {
+          "word": "8A",
+          "guess": "RAPID"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "CAKE"
+        },
+        {
+          "word": "8A",
+          "guess": "RAPID"
+        },
+        {
+          "word": "1A",
+          "guess": "GROWTH"
+        },
+        {
+          "word": "2D",
+          "guess": "TRUST"
+        },
+        {
+          "word": "3A",
+          "guess": "CULT"
+        },
+        {
+          "word": "4D",
+          "guess": "TRAILER"
+        },
+        {
+          "word": "5D",
+          "guess": "MONEY"
+        },
+        {
+          "word": "6A",
+          "guess": "MASHRAFE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "IIPDATA"
+        },
+        {
+          "word": "2D",
+          "guess": "TRUST"
+        },
+        {
+          "word": "8A",
+          "guess": "RAPID"
+        },
+        {
+          "word": "3A",
+          "guess": "CULT"
+        },
+        {
+          "word": "4D",
+          "guess": "TRAILER"
+        },
+        {
+          "word": "5D",
+          "guess": "MONEY"
+        },
+        {
+          "word": "6A",
+          "guess": "MORTAZA"
+        },
+        {
+          "word": "7A",
+          "guess": "CAKE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

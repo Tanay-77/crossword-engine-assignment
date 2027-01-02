@@ -14,6 +14,10 @@ Across three unseen dates, the penalty fell from **5 to 3**. Both versions hit t
 
 [Final puzzles](submission/) | [One-page report](submission/report.pdf) | [Training log](submission/improvement_log.md) | [All scores](docs/evaluation_results.json) | [Report text](docs/report.md)
 
+Full news text is not included, so the historical runs can't be reproduced exactly. results/ contains the puzzles, guesses and playbook changes. To run it again, fetch news first.
+
+Each [training round](results/training/) includes the played puzzle, `playbook.json` before play and `next_playbook.json` after analysis. Compare the [initial puzzles](results/initial/) with the [final puzzles](submission/) by number. The [news source list](results/news_sources.csv) covers all eight dates.
+
 ## Check the puzzles
 
 Use Python 3.11+ in PowerShell from the project folder. This check works offline without an API key.
@@ -34,11 +38,19 @@ python -m venv .venv
 
 Create a local `.env` from `.env.example` and set `GEMINI_API_KEY`. Training uses Gemini and may incur charges.
 
+Fetch five recent days of news first. Run this once per date, replacing `YYYY-MM-DD` with the date in IST. Check the topic counts because RSS history can be limited.
+
+```powershell
+.\.venv\Scripts\python.exe news.py YYYY-MM-DD
+```
+
+Then run all five rounds with one command.
+
 ```powershell
 python run.py train
 ```
 
-With an empty cache, training requests the previous five days of news in IST. RSS history can be limited. To cache a specific date first, replace `YYYY-MM-DD` in `.\.venv\Scripts\python.exe news.py YYYY-MM-DD`. Training uses the five latest cached dates when available. Keep evaluation dates out of the training cache.
+Training uses the five latest cached dates when available. Keep evaluation dates out of the training cache.
 
 Rerun the training command to resume an interrupted run. Progress is saved in `data/training/`. The submitted puzzles stay unchanged.
 

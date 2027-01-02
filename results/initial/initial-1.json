@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "initial-1",
+  "news_date": "2026-12-25",
+  "grid": [
+    "##VFX####",
+    "##E######",
+    "##N###P#B",
+    "##UPASANA",
+    "S#E###C#I",
+    "CAST##K#L",
+    "A#####A##",
+    "M#####G##",
+    "###FILE##"
+  ],
+  "words": [
+    {
+      "answer": "VFX",
+      "clue": "Visual effects shots being improved for King's edit",
+      "topic": "entertainment",
+      "source": {
+        "title": "Shah Rukh Khan’s King to be shortened by 15-17 minutes, VFX shots to be improved",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/shah-rukh-khan-king-edited-shortened-by-15-17-minutes-vfx-shots-improved-11020493/",
+        "published_date": "2026-12-25"
+      },
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3
+    },
+    {
+      "answer": "VENUES",
+      "clue": "Physical infrastructure required for hosting Olympic sporting events",
+      "topic": "sports",
+      "source": {
+        "title": "Hosting Olympics needs venues & money… winning needs a 10-year-old being coached well today",
+        "url": "https://indianexpress.com/article/sports/tejaswin-shankar-indian-athletics-roadmap-coaching-2036-olympics-11020613/",
+        "published_date": "2026-12-25"
+      },
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3
+    },
+    {
+      "answer": "PACKAGE",
+      "clue": "Financial incentive described by the Delhi Capitals owner",
+      "topic": "sports",
+      "source": {
+        "title": "PSL gig a ‘retirement package’, says Delhi Capitals co-owner Parth Jindal",
+        "url": "https://indianexpress.com/article/sports/cricket/parth-jindal-psl-retirement-package-unprofessional-ipl-11021112/",
+        "published_date": "2026-12-25"
+      },
+      "id": "2D",
+      "direction": "down",
+      "row": 3,
+      "col": 7
+    },
+    {
+      "answer": "BAIL",
+      "clue": "A legal temporary release granted to some AAP candidates",
+      "topic": "current_affairs",
+      "source": {
+        "title": "In Punjab, 6 AAP candidates face ED heat on poll eve: CM’s OSD to Minister, MLAs",
+        "url": "https://indianexpress.com/article/political-pulse/punjab-assembly-elections-aap-candidates-ed-probes-bhagwant-mann-11020987/",
+        "published_date": "2026-12-25"
+      },
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 9
+    },
+    {
+      "answer": "UPASANA",
+      "clue": "Celebrity who praised Allu Arjun for his parenting values",
+      "topic": "entertainment",
+      "source": {
+        "title": "Allu Arjun’s son Allu Ayaan takes Ayyappa Deeksha, Upasana calls it ‘true parenting’",
+        "url": "https://indianexpress.com/article/entertainment/telugu/allu-arjuns-son-allu-ayaan-takes-ayyappa-deeksha-upasana-calls-it-true-parenting-11020810/",
+        "published_date": "2026-12-25"
+      },
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 3
+    },
+    {
+      "answer": "SCAM",
+      "clue": "Racket involving a demand of thirty-six thousand rupees",
+      "topic": "current_affairs",
+      "source": {
+        "title": "3 interview rounds, then a Rs 36,000 demand: Inside India’s job scam racket",
+        "url": "https://indianexpress.com/article/technology/inside-india-job-scam-racket-the-safe-side-11019699/",
+        "published_date": "2026-12-25"
+      },
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 1
+    },
+    {
+      "answer": "CAST",
+      "clue": "The set of actors appearing in an ensemble movie",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Aditya Dhar turns unknowns into stars’: Ram Gopal Varma’s veiled dig a day after King’s release",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/aditya-dhar-turns-unknowns-into-stars-ram-gopal-varmas-veiled-dig-a-day-after-kings-release-11020691/",
+        "published_date": "2026-12-25"
+      },
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1
+    },
+    {
+      "answer": "FILE",
+      "clue": "Data stored on a server that hackers left exposed",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Microsoft tracked hackers using AI: Here’s how they planned, executed cyber attacks",
+        "url": "https://indianexpress.com/article/technology/artificial-intelligence/ai-cyber-attacks-what-microsoft-found-hackers-operations-11020218/",
+        "published_date": "2026-12-25"
+      },
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 4
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "VFX"
+        },
+        {
+          "word": "1D",
+          "guess": "VENUES"
+        },
+        {
+          "word": "2D",
+          "guess": "PAYBACK"
+        },
+        {
+          "word": "4A",
+          "guess": "UPASANA"
+        },
+        {
+          "word": "3D",
+          "guess": "BAIL"
+        },
+        {
+          "word": "5D",
+          "guess": "JOBS"
+        },
+        {
+          "word": "6A",
+          "guess": "CAST"
+        },
+        {
+          "word": "7A",
+          "guess": "FILE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "UPASANA"
+        },
+        {
+          "word": "1A",
+          "guess": "VFX"
+        },
+        {
+          "word": "1D",
+          "guess": "VENUES"
+        },
+        {
+          "word": "2D",
+          "guess": "PACKAGE"
+        },
+        {
+          "word": "3D",
+          "guess": "BAIL"
+        },
+        {
+          "word": "5D",
+          "guess": "JOBS"
+        },
+        {
+          "word": "6A",
+          "guess": "CAST"
+        },
+        {
+          "word": "7A",
+          "guess": "DATA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "VFX"
+        },
+        {
+          "word": "1D",
+          "guess": "VENUES"
+        },
+        {
+          "word": "2D",
+          "guess": "PACKAGE"
+        },
+        {
+          "word": "3D",
+          "guess": "BAIL"
+        },
+        {
+          "word": "4A",
+          "guess": "UPASANA"
+        },
+        {
+          "word": "5D",
+          "guess": "JOBS"
+        },
+        {
+          "word": "6A",
+          "guess": "CAST"
+        },
+        {
+          "word": "7A",
+          "guess": "DATA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

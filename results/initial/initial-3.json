@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "initial-3",
+  "news_date": "2027-01-01",
+  "grid": [
+    "######R##",
+    "######E##",
+    "MUSIC#B##",
+    "E###A#E##",
+    "E#S#POLLS",
+    "T#Q#T###W",
+    "I#U#I###A",
+    "N#A#O###P",
+    "G#DUNE###"
+  ],
+  "words": [
+    {
+      "answer": "REBEL",
+      "clue": "Trinamool parliamentarians voting against party lines create tension",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Trinamool rebel MPs voted with BJP, now push for ministry. Bengal BJP split",
+        "url": "https://indianexpress.com/article/political-pulse/friends-in-delhi-not-so-in-bengal-the-curious-case-of-bjp-ncpi-relationship-11028829/",
+        "published_date": "2027-01-01"
+      },
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 7
+    },
+    {
+      "answer": "MUSIC",
+      "clue": "Audio element crafted using unconventional items for cinema",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ustad Taufiq Qureshi used ‘trash material’ to create the soundtrack for Hrithik Roshan’s Dhoom 2 entry",
+        "url": "https://indianexpress.com/article/entertainment/music/ustad-taufiq-qureshi-used-trash-material-to-create-the-soundtrack-for-hrithik-roshans-dhoom-2-entry-11029421/",
+        "published_date": "2027-01-01"
+      },
+      "id": "2A",
+      "direction": "across",
+      "row": 3,
+      "col": 1
+    },
+    {
+      "answer": "MEETING",
+      "clue": "Sports ministry invites stakeholders for a formal discussion",
+      "topic": "sports",
+      "source": {
+        "title": "Sports Ministry invites IPL stakeholders for meeting",
+        "url": "https://indianexpress.com/article/sports/sports-ministry-ipl-stakeholders-meeting-sustainability-mandaviya-11029951/",
+        "published_date": "2027-01-01"
+      },
+      "id": "2D",
+      "direction": "down",
+      "row": 3,
+      "col": 1
+    },
+    {
+      "answer": "CAPTION",
+      "clue": "Cryptic text beneath an actor's Instagram post",
+      "topic": "entertainment",
+      "source": {
+        "title": "Salman Khan’s photo with bruised eye sparks concern among fans",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/salman-khans-photo-with-bruised-eye-sparks-concern-among-fans-11029934/",
+        "published_date": "2027-01-01"
+      },
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 5
+    },
+    {
+      "answer": "SQUAD",
+      "clue": "Athletes excluded from Zimbabwe touring roster",
+      "topic": "sports",
+      "source": {
+        "title": "Why Yashasvi Jaiswal should have been in India squad for Zimbabwe series",
+        "url": "https://indianexpress.com/article/sports/cricket/yashasvi-jaiswal-vijay-hazare-trophy-zimbabwe-odi-squad-omission-11029788/",
+        "published_date": "2027-01-01"
+      },
+      "id": "4D",
+      "direction": "down",
+      "row": 5,
+      "col": 3
+    },
+    {
+      "answer": "POLLS",
+      "clue": "Upcoming Uttarakhand assembly contests causing political anxiety",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Why AAP stares at ‘peculiar problems’ ahead of Uttarakhand polls",
+        "url": "https://indianexpress.com/article/political-pulse/aap-uttarakhand-assembly-polls-strategy-2027-arvind-kejriwal-11028814/",
+        "published_date": "2027-01-01"
+      },
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 5
+    },
+    {
+      "answer": "SWAP",
+      "clue": "RBI's temporary currency facility to boost foreign reserves",
+      "topic": "current_affairs",
+      "source": {
+        "title": "RBI swap scheme draws $166.88 bn in forex inflows, FCNR(B) deposits contribute 80%",
+        "url": "https://indianexpress.com/article/business/rbi-swap-scheme-draws-billion-in-forex-inflows-fcnrb-deposits-contribute-80-11029733/",
+        "published_date": "2027-01-01"
+      },
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 9
+    },
+    {
+      "answer": "DUNE",
+      "clue": "Arrakis landscape featured in a trilogy of films",
+      "topic": "entertainment",
+      "source": {
+        "title": "Denis Villeneuve on directing Robert Pattinson’s James Bond film: ‘Won’t bring me awards or glory’",
+        "url": "https://indianexpress.com/article/entertainment/hollywood/denis-villeneuve-on-directing-james-bond-film-starring-robert-pattinson-11029516/",
+        "published_date": "2027-01-01"
+      },
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 3
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "MEETING"
+        },
+        {
+          "word": "2A",
+          "guess": "MUSIC"
+        },
+        {
+          "word": "1D",
+          "guess": "REBEL"
+        },
+        {
+          "word": "3D",
+          "guess": "CAPTION"
+        },
+        {
+          "word": "4D",
+          "guess": "JASAL"
+        },
+        {
+          "word": "5A",
+          "guess": "POLLS"
+        },
+        {
+          "word": "6D",
+          "guess": "SWAP"
+        },
+        {
+          "word": "7A",
+          "guess": "DUNE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "DUNE"
+        },
+        {
+          "word": "2A",
+          "guess": "SOUND"
+        },
+        {
+          "word": "1D",
+          "guess": "REBEL"
+        },
+        {
+          "word": "2D",
+          "guess": "MEETING"
+        },
+        {
+          "word": "3D",
+          "guess": "CAPTION"
+        },
+        {
+          "word": "4D",
+          "guess": "JASWAL"
+        },
+        {
+          "word": "5A",
+          "guess": "POLLS"
+        },
+        {
+          "word": "6D",
+          "guess": "SWAP"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "SOUND"
+        },
+        {
+          "word": "2D",
+          "guess": "MEETING"
+        },
+        {
+          "word": "1D",
+          "guess": "REBEL"
+        },
+        {
+          "word": "3D",
+          "guess": "CAPTION"
+        },
+        {
+          "word": "4D",
+          "guess": "JASWAL"
+        },
+        {
+          "word": "5A",
+          "guess": "POLLS"
+        },
+        {
+          "word": "6D",
+          "guess": "SWAP"
+        },
+        {
+          "word": "7A",
+          "guess": "DUNE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

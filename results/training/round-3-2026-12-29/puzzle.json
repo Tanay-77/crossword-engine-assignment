@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "news-2026-12-29",
+  "news_date": "2026-12-29",
+  "grid": [
+    "#####R###",
+    "####HOME#",
+    "#####L###",
+    "##FIDE###",
+    "##I#E####",
+    "R#L#A####",
+    "AGM#L####",
+    "U########",
+    "TOOL#####"
+  ],
+  "words": [
+    {
+      "answer": "ROLE",
+      "clue": "Mishra addresses classic eighties Bollywood casting rumor",
+      "topic": "entertainment",
+      "source": {
+        "title": "Was Piyush Mishra offered Salman Khan’s role in Maine Pyar Kiya? Actor says ‘it is half true’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/was-piyush-mishra-offered-salman-khans-role-in-maine-pyar-kiya-actor-says-it-is-half-true-11025694/",
+        "published_date": "2026-12-29"
+      },
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 6
+    },
+    {
+      "answer": "HOME",
+      "clue": "A three-bedroom property bought by a celebrity's son",
+      "topic": "entertainment",
+      "source": {
+        "title": "Archana Puran Singh’s son Ayushmaan buys 3-BHK at 27 with YouTube, Instagram earnings",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/archana-puran-singh-son-ayushmaan-buys-3-bhk-at-27-with-youtube-instagram-earnings-home-tour-11025346/",
+        "published_date": "2026-12-29"
+      },
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 5
+    },
+    {
+      "answer": "FIDE",
+      "clue": "International chess federation for circuit points",
+      "topic": "sports",
+      "source": {
+        "title": "Tata Steel Chess India earns place in FIDE Circuit 2026–27",
+        "url": "https://indianexpress.com/article/sports/chess/tata-steel-chess-india-fide-circuit-2026-27-viswanathan-anand-11026086/",
+        "published_date": "2026-12-29"
+      },
+      "id": "3A",
+      "direction": "across",
+      "row": 4,
+      "col": 3
+    },
+    {
+      "answer": "FILM",
+      "clue": "King movie scenes that trigger controversy",
+      "topic": "entertainment",
+      "source": {
+        "title": "Complaint filed against Shah Rukh Khan, producers over portrayal of burqa-clad woman in King",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/complaint-filed-against-shah-rukh-khan-over-portrayal-of-burqa-clad-woman-in-king-11025948/",
+        "published_date": "2026-12-29"
+      },
+      "id": "3D",
+      "direction": "down",
+      "row": 4,
+      "col": 3
+    },
+    {
+      "answer": "DEAL",
+      "clue": "Congress and allies work towards this Goa seat sharing arrangement",
+      "topic": "current_affairs",
+      "source": {
+        "title": "In Goa, Congress poised to seal seat deal with allies as Shivakumar steps up play",
+        "url": "https://indianexpress.com/article/political-pulse/goa-assembly-elections-congress-opposition-alliance-seat-sharing-11024765/",
+        "published_date": "2026-12-29"
+      },
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 5
+    },
+    {
+      "answer": "RAUT",
+      "clue": "Sanjay, who faces BJP protests over Maratha history comments",
+      "topic": "current_affairs",
+      "source": {
+        "title": "As BJP-Sanjay Raut spar, why Sambhaji legacy galvanises Maharashtra politics",
+        "url": "https://indianexpress.com/article/political-pulse/sambhaji-maharaj-legacy-maharashtra-politics-sanjay-raut-11025682/",
+        "published_date": "2026-12-29"
+      },
+      "id": "5D",
+      "direction": "down",
+      "row": 6,
+      "col": 1
+    },
+    {
+      "answer": "AGM",
+      "clue": "Annual meeting where shareholders address key governance issues",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Tata Trusts row: Charity Commissioner relaxes curbs on SRTT, allows meeting to appoint 3 new trustees",
+        "url": "https://indianexpress.com/article/business/tata-trusts-governance-dispute-noel-tata-11026005/",
+        "published_date": "2026-12-29"
+      },
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 1
+    },
+    {
+      "answer": "TOOL",
+      "clue": "Embedded feature Anthropic removed following backlash over user data",
+      "topic": "current_affairs",
+      "source": {
+        "title": "How Anthropic secretly inspected Claude users’ devices, and why it disabled the tool",
+        "url": "https://indianexpress.com/article/technology/artificial-intelligence/what-is-anthropic-umber-finch-experiment-claude-user-privacy-11025282/",
+        "published_date": "2026-12-29"
+      },
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "HALF"
+        },
+        {
+          "word": "3A",
+          "guess": "FIDE"
+        },
+        {
+          "word": "2A",
+          "guess": "FLAT"
+        },
+        {
+          "word": "3D",
+          "guess": "DURG"
+        },
+        {
+          "word": "4D",
+          "guess": "DEAL"
+        },
+        {
+          "word": "5D",
+          "guess": "RAUT"
+        },
+        {
+          "word": "6A",
+          "guess": "AGM"
+        },
+        {
+          "word": "7A",
+          "guess": "TOOL"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "PIYUSH"
+        },
+        {
+          "word": "3A",
+          "guess": "FIDE"
+        },
+        {
+          "word": "2A",
+          "guess": "BHK3"
+        },
+        {
+          "word": "3D",
+          "guess": "DURG"
+        },
+        {
+          "word": "4D",
+          "guess": "DEAL"
+        },
+        {
+          "word": "5D",
+          "guess": "RAUT"
+        },
+        {
+          "word": "6A",
+          "guess": "AGM"
+        },
+        {
+          "word": "7A",
+          "guess": "TOOL"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "PIYU"
+        },
+        {
+          "word": "2A",
+          "guess": "BHK"
+        },
+        {
+          "word": "3A",
+          "guess": "FIDE"
+        },
+        {
+          "word": "3D",
+          "guess": "PUJA"
+        },
+        {
+          "word": "4D",
+          "guess": "DEAL"
+        },
+        {
+          "word": "5D",
+          "guess": "RAUT"
+        },
+        {
+          "word": "6A",
+          "guess": "AGM"
+        },
+        {
+          "word": "7A",
+          "guess": "FINCH"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

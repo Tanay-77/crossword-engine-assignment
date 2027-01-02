@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "initial-2",
+  "news_date": "2026-12-26",
+  "grid": [
+    "#####T###",
+    "#H#FORM##",
+    "CUBA#A###",
+    "#M#N#D#K#",
+    "#A#SCENE#",
+    "#N#####Y#",
+    "GIFT#####",
+    "#S#######",
+    "#T#######"
+  ],
+  "words": [
+    {
+      "answer": "TRADE",
+      "clue": "Nasscom assessment of US white-collar offshoring order",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Offshoring not a ‘zero-sum game’: Nasscom on Trump’s review order",
+        "url": "https://indianexpress.com/article/business/donald-trump-offshoring-not-a-zero-sum-game-nasscom-review-order-11021173/",
+        "published_date": "2026-12-26"
+      },
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 6
+    },
+    {
+      "answer": "HUMANIST",
+      "clue": "Identity chosen over feminist for gender equality",
+      "topic": "entertainment",
+      "source": {
+        "title": "Genelia Deshmukh addresses feminism row, says she will call out ‘uncalled-for male-bashing’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/genelia-deshmukh-addresses-feminism-row-says-she-will-call-out-uncalled-for-male-bashing-11021961/",
+        "published_date": "2026-12-26"
+      },
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 2
+    },
+    {
+      "answer": "FORM",
+      "clue": "Tilak Varma dismisses talk of captain's worrying state",
+      "topic": "sports",
+      "source": {
+        "title": "Shreyas Iyer’s form not a concern as long India are winning, says Tilak Varma",
+        "url": "https://indianexpress.com/article/sports/cricket/shreyas-iyer-form-tilak-varma-backing-india-sri-lanka-t20i-pune-11021962/",
+        "published_date": "2026-12-26"
+      },
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 4
+    },
+    {
+      "answer": "FANS",
+      "clue": "Supporters backing a protest movement against Old Trafford ownership",
+      "topic": "sports",
+      "source": {
+        "title": "Why Manchester United fans want to turn Old Trafford into sea of green and gold on Sunday",
+        "url": "https://indianexpress.com/article/sports/football/manchester-united-fan-protests-old-trafford-green-and-gold-glazers-premier-league-relegation-11021851/",
+        "published_date": "2026-12-26"
+      },
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 4
+    },
+    {
+      "answer": "CUBA",
+      "clue": "Warship location near US waters",
+      "topic": "current_affairs",
+      "source": {
+        "title": "US warship USS Hershel ‘Woody’ Williams, choppers spotted off Cuba as Trump weighs military action",
+        "url": "https://indianexpress.com/article/world/us-warship-spotted-off-cuba-trump-military-action-11022070/",
+        "published_date": "2026-12-26"
+      },
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 1
+    },
+    {
+      "answer": "KEY",
+      "clue": "Financial aid factor for Punjab women voters",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Theme song of AAP, Opposition campaigns, why women hold the key to Punjab polls",
+        "url": "https://indianexpress.com/article/political-pulse/why-women-hold-the-key-to-punjab-polls-11021188/",
+        "published_date": "2026-12-26"
+      },
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 8
+    },
+    {
+      "answer": "SCENE",
+      "clue": "Controversial Mahabharat segment from 1983 cult satire",
+      "topic": "entertainment",
+      "source": {
+        "title": "Naseeruddin Shah says Jaane Bhi Do Yaaro’s Mahabharat scene can get ‘you lynched’ now",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/naseeruddin-shah-jaane-bhi-do-yaaro-mahabharat-scene-cant-be-done-today-lynched-now-11021036/",
+        "published_date": "2026-12-26"
+      },
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 4
+    },
+    {
+      "answer": "GIFT",
+      "clue": "Farah Khan received this relaxing holiday service from her daughter",
+      "topic": "entertainment",
+      "source": {
+        "title": "Janhvi’s Christmas wish disappoints boyfriend Shikhar; Katrina celebrates with sister Isabelle",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/christmas-2026-janhvi-kapoor-shikhar-pahariya-katrina-kaif-samantha-ruth-prabhu-kartik-aaryan-11021716/",
+        "published_date": "2026-12-26"
+      },
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "TRADE"
+        },
+        {
+          "word": "3A",
+          "guess": "FORM"
+        },
+        {
+          "word": "3D",
+          "guess": "PBLU"
+        },
+        {
+          "word": "2D",
+          "guess": "FEMINISM"
+        },
+        {
+          "word": "4A",
+          "guess": "CUBA"
+        },
+        {
+          "word": "5D",
+          "guess": "KEY"
+        },
+        {
+          "word": "6A",
+          "guess": "SCENE"
+        },
+        {
+          "word": "7A",
+          "guess": "FOOT"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "GAMES"
+        },
+        {
+          "word": "2D",
+          "guess": "HUMANIST"
+        },
+        {
+          "word": "3A",
+          "guess": "FORM"
+        },
+        {
+          "word": "3D",
+          "guess": "GOLD"
+        },
+        {
+          "word": "4A",
+          "guess": "CUBA"
+        },
+        {
+          "word": "5D",
+          "guess": "AAP"
+        },
+        {
+          "word": "6A",
+          "guess": "SCENE"
+        },
+        {
+          "word": "7A",
+          "guess": "FOOT"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "GLAZ"
+        },
+        {
+          "word": "1D",
+          "guess": "STUDY"
+        },
+        {
+          "word": "2D",
+          "guess": "FEMINISM"
+        },
+        {
+          "word": "3A",
+          "guess": "FORM"
+        },
+        {
+          "word": "4A",
+          "guess": "CUBA"
+        },
+        {
+          "word": "5D",
+          "guess": "AID"
+        },
+        {
+          "word": "6A",
+          "guess": "JAANE"
+        },
+        {
+          "word": "7A",
+          "guess": "SPAS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 2
+    }
+  ]
+}
