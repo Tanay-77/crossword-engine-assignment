@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-25",
+  "grid": [
+    "###CHESS#",
+    "###O#####",
+    "#S#A##V##",
+    "#T#C#BILL",
+    "PUSH##E#A",
+    "#D####W#N",
+    "REMARKS#D",
+    "#N#######",
+    "#T#######"
+  ],
+  "words": [
+    {
+      "answer": "CHESS",
+      "clue": "Tournament strategy board game featuring Arjun",
+      "topic": "sports",
+      "source": {
+        "title": "No Gukesh, no issue! Arjun, Pragg and Nihal lead 22-player-strong Indian challenge to Magnus Carlsen",
+        "url": "https://indianexpress.com/article/sports/chess/gukesh-arjun-erigaisi-praggnanandhaa-nihal-sarin-magnus-carlsen-11021158/",
+        "published_date": "2026-12-25"
+      },
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 4
+    },
+    {
+      "answer": "COACH",
+      "clue": "Expert responsible for planning athletic training and development",
+      "topic": "sports",
+      "source": {
+        "title": "Hosting Olympics needs venues & money… winning needs a 10-year-old being coached well today",
+        "url": "https://indianexpress.com/article/sports/tejaswin-shankar-indian-athletics-roadmap-coaching-2036-olympics-11020613/",
+        "published_date": "2026-12-25"
+      },
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 4
+    },
+    {
+      "answer": "STUDENT",
+      "clue": "Individual advised to avoid violent and extremist campus ideologies",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Rajnath Singh warns students against ideologies glorifying violence, cites SIMI as example",
+        "url": "https://indianexpress.com/article/india/rajnath-singh-abvp-conference-hyderabad-simi-extremism-membership-record-11021083/",
+        "published_date": "2026-12-25"
+      },
+      "id": "2D",
+      "direction": "down",
+      "row": 3,
+      "col": 2
+    },
+    {
+      "answer": "VIEWS",
+      "clue": "New Delhi invites public feedback on cyber-security AI mandates",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Government seeks views on mandatory access to cyber-capable AI models, safeguards for encryption",
+        "url": "https://indianexpress.com/article/business/budget/government-seeks-views-on-mandatory-access-to-cyber-capable-ai-models-safeguards-for-encryption-11020254/",
+        "published_date": "2026-12-25"
+      },
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 7
+    },
+    {
+      "answer": "BILL",
+      "clue": "China-related legislative act awaiting signature",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Trump to sign bill restricting China’s access to AI chips; Beijing warns of retaliation",
+        "url": "https://indianexpress.com/article/world/donald-trump-china-ai-chip-export-restrictions-bill-11021101/",
+        "published_date": "2026-12-25"
+      },
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 6
+    },
+    {
+      "answer": "LAND",
+      "clue": "Route planned for the former leader to re-enter via Petrapole-Benapole",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Sheikh Hasina will return to Bangladesh via Bengal land crossing on Dec 28, says her party",
+        "url": "https://indianexpress.com/article/india/sheikh-hasina-awami-league-petrapole-benapole-border-return-bangladesh-unrest-11021099/",
+        "published_date": "2026-12-25"
+      },
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 9
+    },
+    {
+      "answer": "PUSH",
+      "clue": "Policy impetus needed for regional industrial manufacturing growth",
+      "topic": "current_affairs",
+      "source": {
+        "title": "To boost West Bengal manufacturing, ADB calls for $21-billion policy push",
+        "url": "https://indianexpress.com/article/business/west-bengal-manufacturing-adb-calls-policy-push-11020569/",
+        "published_date": "2026-12-25"
+      },
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1
+    },
+    {
+      "answer": "REMARKS",
+      "clue": "Spoken comments that triggered a nostalgia syndrome debate",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dalip Tahil mocks Naseeruddin Shah’s Dhurandhar remarks: ‘Senior actors nostalgia syndrome’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/dalip-tahil-mocks-naseeruddin-shahs-dhurandhar-remarks-senior-actors-nostalgia-syndrome-11020909/",
+        "published_date": "2026-12-25"
+      },
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "CHESS"
+        },
+        {
+          "word": "1D",
+          "guess": "COACH"
+        },
+        {
+          "word": "2D",
+          "guess": "STUDENT"
+        },
+        {
+          "word": "3D",
+          "guess": "RULES"
+        },
+        {
+          "word": "4A",
+          "guess": "BILL"
+        },
+        {
+          "word": "5D",
+          "guess": "LAND"
+        },
+        {
+          "word": "6A",
+          "guess": "FUND"
+        },
+        {
+          "word": "7A",
+          "guess": "REMARKS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "CHESS"
+        },
+        {
+          "word": "1D",
+          "guess": "COACH"
+        },
+        {
+          "word": "2D",
+          "guess": "STUDENT"
+        },
+        {
+          "word": "3D",
+          "guess": "RULES"
+        },
+        {
+          "word": "4A",
+          "guess": "BILL"
+        },
+        {
+          "word": "5D",
+          "guess": "ROAD"
+        },
+        {
+          "word": "6A",
+          "guess": "STUD"
+        },
+        {
+          "word": "7A",
+          "guess": "REMARKS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "CHESS"
+        },
+        {
+          "word": "1D",
+          "guess": "COACH"
+        },
+        {
+          "word": "2D",
+          "guess": "STUDENT"
+        },
+        {
+          "word": "3D",
+          "guess": "MEYTY"
+        },
+        {
+          "word": "4A",
+          "guess": "BILL"
+        },
+        {
+          "word": "5D",
+          "guess": "ROAD"
+        },
+        {
+          "word": "6A",
+          "guess": "PUSH"
+        },
+        {
+          "word": "7A",
+          "guess": "REMARKS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

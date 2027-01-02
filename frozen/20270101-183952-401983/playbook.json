@@ -1,0 +1,16 @@
+{
+  "topic_quota": {
+    "sports": 2,
+    "entertainment": 1,
+    "current_affairs": 5,
+    "other": 0
+  },
+  "headline_share": 0.625,
+  "max_names": 3,
+  "clue_directness": 1,
+  "answer_familiarity": 4,
+  "candidate_count": 30,
+  "seed": 0,
+  "time_limit": 5,
+  "model": "gemini-3.1-flash-lite"
+}

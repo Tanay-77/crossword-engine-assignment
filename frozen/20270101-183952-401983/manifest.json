@@ -1,0 +1,30 @@
+{
+  "run": "20270101-183952-401983",
+  "training_days": [
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
+  ],
+  "initial_playbook_sha256": "236e8283313e438d18a11273590c042ec0560020e21c78ee7c910d8afa6a05ec",
+  "player_prompt_sha256": "563d948e98b6e1d9b2b9925785b283fae9a29898f7b2ddcebc05a61748347cae",
+  "training_data": {
+    "data/news/2026-12-27.json": "9c08c42c8b0709d1dc72be7590801c8bb05bb6b611656afd842fb80f92389a14",
+    "data/news/2026-12-28.json": "2ae092757f570e94c874c709cd2af4712795fa4a54fd7cae6992f0fd2ac5595e",
+    "data/news/2026-12-29.json": "ae66b366b84c56d83d38972ab65e817cae39d6f8f9c9d61389662d2723d61451",
+    "data/news/2026-12-30.json": "4750df8bf76f6f3436e2cc8d7fbf090cd0ee04568d3c1e302dce1897c2ee647a",
+    "data/news/2026-12-31.json": "96b67136d4b4b5730768ea01561ea2909038ed29e37c65e1eb995eb04cd3acfa"
+  },
+  "files": {
+    "check_puzzle.py": "f58904bcb1d9f8ab0527a071b03c24d5f310ffdf72af5cc2318b51d5abd18d1b",
+    "creator.py": "9e6e605488374307952254ba568910b56e9a4f97e8cc70ee40a91544ff2f05ac",
+    "grid.py": "b3ef1f3e6f95fd8f4591e2d0e14d2a2108af75dcc57ac4894d1df9fd1e60ac04",
+    "llm.py": "3aa1c0fd04e758946da056a84238b4f571235b5f0c421c46f1f3343775f9212b",
+    "news.py": "e63f2f4ea4b876816efef3341e97474ed52b3b7e2bfad35bbdcc18e31123bda2",
+    "playbook.json": "d3fb23991b19ac4e210b9fbb724ae1f46ce90799d111dbc1771dcf4d372fdbf2",
+    "player.py": "e08cb4e5141fabbe6acf387833d024cae87acfcb162abcd0a47eb8881ee748fd",
+    "requirements.txt": "f732b943b0ebba6b3f7983fc74f58b7b78cd614e1744853922cc76886e583ca3",
+    "run.py": "92e238ed6ba729a480c2bc8ac8749d71af371b106e3843e5aa65398260e8f385"
+  }
+}

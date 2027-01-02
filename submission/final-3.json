@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2027-01-01",
+  "grid": [
+    "########O",
+    "######C#B",
+    "M####JOKE",
+    "E#P#C#P#L",
+    "E#E#A#S#I",
+    "T#R#S###S",
+    "I#M#TRUNK",
+    "NOISE####",
+    "G#T#S####"
+  ],
+  "words": [
+    {
+      "answer": "OBELISK",
+      "clue": "Sixty-five-foot structure erected by the Company in 1822",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Mahars for the British, Arabs for the Peshwa: Who fought at Bhima Koregaon",
+        "url": "https://indianexpress.com/article/political-pulse/why-bhima-koregaon-draws-lakhs-of-dalits-to-200-year-old-british-era-memorial-on-january-1-11028890/",
+        "published_date": "2027-01-01"
+      },
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 9
+    },
+    {
+      "answer": "COPS",
+      "clue": "Authorities avoided by New Year revellers in Daman",
+      "topic": "current_affairs",
+      "source": {
+        "title": "No hotel rooms? Daman MP offers revellers beds on New Year’s Eve to avoid Gujarat cops",
+        "url": "https://indianexpress.com/article/political-pulse/daman-mp-umeshbhai-patel-hosts-327-new-year-revellers-overnight-to-shield-them-from-gujarat-prohibition-arrests-and-curb-drunk-driving-11029841/",
+        "published_date": "2027-01-01"
+      },
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 7
+    },
+    {
+      "answer": "MEETING",
+      "clue": "Ministry invites league stakeholders for a scheduled sit-down",
+      "topic": "sports",
+      "source": {
+        "title": "Sports Ministry invites IPL stakeholders for meeting",
+        "url": "https://indianexpress.com/article/sports/sports-ministry-ipl-stakeholders-meeting-sustainability-mandaviya-11029951/",
+        "published_date": "2027-01-01"
+      },
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 1
+    },
+    {
+      "answer": "JOKE",
+      "clue": "Description used for seat-sharing with Congress party",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Decoding SP’s seat-sharing ‘joke’ on Congress: BJP won 36 of 44 seats in last two UP polls",
+        "url": "https://indianexpress.com/article/political-pulse/uttar-pradesh-assembly-elections-sp-congress-alliance-seat-sharing-11028825/",
+        "published_date": "2027-01-01"
+      },
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 6
+    },
+    {
+      "answer": "PERMIT",
+      "clue": "Document needed to legally drive a vehicle",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Frequent traffic offenders may face up to 2% higher insurance premiums",
+        "url": "https://indianexpress.com/article/business/frequent-traffic-offenders-higher-insurance-premiums-11029945/",
+        "published_date": "2027-01-01"
+      },
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 3
+    },
+    {
+      "answer": "CASTES",
+      "clue": "Groups with UGC norms on their minds",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Upper castes, UGC norms on their mind, new parties enter UP poll arena",
+        "url": "https://indianexpress.com/article/political-pulse/uttar-pradesh-assembly-elections-new-political-parties-entry-11028813/",
+        "published_date": "2027-01-01"
+      },
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 5
+    },
+    {
+      "answer": "TRUNK",
+      "clue": "Elongated appendage raised behind Manju in the eerie film poster",
+      "topic": "entertainment",
+      "source": {
+        "title": "Manju Warrier and a towering elephant: Odiyan’s first look hides more than it shows",
+        "url": "https://indianexpress.com/article/entertainment/malayalam/prithviraj-and-manju-warrier-film-odiyan-first-look-hides-more-than-it-shows-11029616/",
+        "published_date": "2027-01-01"
+      },
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 5
+    },
+    {
+      "answer": "NOISE",
+      "clue": "Batting coach dismisses the criticism of a game",
+      "topic": "sports",
+      "source": {
+        "title": "Batting coach on concerns over Iyer’s short ball game: ‘Noise is always there’",
+        "url": "https://indianexpress.com/article/sports/cricket/shreyas-iyer-short-ball-kanitkar-india-zimbabwe-odi-eden-gardens-11029918/",
+        "published_date": "2027-01-01"
+      },
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "MEETING"
+        },
+        {
+          "word": "8A",
+          "guess": "NOISE"
+        },
+        {
+          "word": "4A",
+          "guess": "JOKE"
+        },
+        {
+          "word": "7A",
+          "guess": "TRUNK"
+        },
+        {
+          "word": "1D",
+          "guess": "OBELISK"
+        },
+        {
+          "word": "2D",
+          "guess": "COPS"
+        },
+        {
+          "word": "5D",
+          "guess": "LICENSE"
+        },
+        {
+          "word": "6D",
+          "guess": "PARTIES"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "NOISE"
+        },
+        {
+          "word": "4A",
+          "guess": "JOKE"
+        },
+        {
+          "word": "3D",
+          "guess": "MEETING"
+        },
+        {
+          "word": "1D",
+          "guess": "OBELISK"
+        },
+        {
+          "word": "2D",
+          "guess": "COPS"
+        },
+        {
+          "word": "5D",
+          "guess": "LICENSE"
+        },
+        {
+          "word": "6D",
+          "guess": "CASTES"
+        },
+        {
+          "word": "7A",
+          "guess": "TRUNK"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "OBELISK"
+        },
+        {
+          "word": "2D",
+          "guess": "COPS"
+        },
+        {
+          "word": "3D",
+          "guess": "MEETING"
+        },
+        {
+          "word": "4A",
+          "guess": "JOKE"
+        },
+        {
+          "word": "5D",
+          "guess": "PERMIT"
+        },
+        {
+          "word": "6D",
+          "guess": "PARTIES"
+        },
+        {
+          "word": "7A",
+          "guess": "TRUNK"
+        },
+        {
+          "word": "8A",
+          "guess": "NOISE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

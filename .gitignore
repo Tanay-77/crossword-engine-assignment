@@ -1,8 +1,11 @@
 .env
+.env.*
+!.env.example
 .venv/
 __pycache__/
 data/news/
 data/creator/
 data/played/
 data/training/
+data/evaluation/
 logs/

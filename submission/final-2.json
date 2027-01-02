@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-26",
+  "grid": [
+    "#P####V##",
+    "LAW##ROUT",
+    "#T####I##",
+    "#E##R#C##",
+    "#NOTICE##",
+    "#T##F####",
+    "##HOLIDAY",
+    "####E##I#",
+    "#######D#"
+  ],
+  "words": [
+    {
+      "answer": "PATENT",
+      "clue": "Legal protection clause causing medicine access hurdles",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Why proposed changes to India’s patent law could delay access to affordable medicines",
+        "url": "https://indianexpress.com/article/explained/explained-health/india-patent-law-changes-generic-drugs-affordable-medicines-11021744/",
+        "published_date": "2026-12-26"
+      },
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2
+    },
+    {
+      "answer": "VOICE",
+      "clue": "Public expression platforms must prioritize and acknowledge",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Social media platforms must act on voice of citizens, make their algorithms transparent: Ashwini Vaishnaw",
+        "url": "https://indianexpress.com/article/business/social-media-platforms-voice-of-citizens-algorithms-transparent-ashwini-vaishnaw-interview-11021247/",
+        "published_date": "2026-12-26"
+      },
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7
+    },
+    {
+      "answer": "LAW",
+      "clue": "Legislation governing railways nearing four decades old",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Bullet train operations, linen theft penalty: Railways to change 37-year-old law",
+        "url": "https://indianexpress.com/article/business/bullet-train-operations-linen-theft-penalty-railways-to-change-37-year-old-law-11021214/",
+        "published_date": "2026-12-26"
+      },
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 1
+    },
+    {
+      "answer": "ROUT",
+      "clue": "Severe election setback suffered by AAP",
+      "topic": "current_affairs",
+      "source": {
+        "title": "BJP-SAD wins Chandigarh ahead of Punjab elections, AAP faces a rout",
+        "url": "https://indianexpress.com/article/political-pulse/in-battle-for-chandigarh-bjp-trumps-congress-aap-routed-11021776/",
+        "published_date": "2026-12-26"
+      },
+      "id": "4A",
+      "direction": "across",
+      "row": 2,
+      "col": 6
+    },
+    {
+      "answer": "RIFLE",
+      "clue": "Sporting equipment used by the new National champion",
+      "topic": "sports",
+      "source": {
+        "title": "Meghana Sajjanar won Asian bronze when 8 months pregnant. Now she’s a National champ 9 months after delivering babygirl",
+        "url": "https://indianexpress.com/article/sports/meghana-sajjanar-national-air-rifle-title-pregnant-comeback-11022102/",
+        "published_date": "2026-12-26"
+      },
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 5
+    },
+    {
+      "answer": "NOTICE",
+      "clue": "Legal warning issued to production team over film content",
+      "topic": "entertainment",
+      "source": {
+        "title": "Shah Rukh Khan’s King gets 8 cuts: Durga Puja scene deleted, Suhana’s fight sequence trimmed",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/king-8-cuts-durga-puja-scene-deleted-shah-rukh-khan-suhana-khan-fight-scene-trimmed-11021947/",
+        "published_date": "2026-12-26"
+      },
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 2
+    },
+    {
+      "answer": "HOLIDAY",
+      "clue": "Seasonal timing for the historic NBA father-son fixture",
+      "topic": "sports",
+      "source": {
+        "title": "Who won the NBA’s first father-son duel when LeBron James faced off against Bronny?",
+        "url": "https://indianexpress.com/article/sports/basketball/lebron-bronny-first-father-son-nba-game-76ers-beat-lakers-11021907/",
+        "published_date": "2026-12-26"
+      },
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 3
+    },
+    {
+      "answer": "AID",
+      "clue": "Funding provided for elderly recreation center operations",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Recreational centres where elderly citizens can unwind: Delhi announces Rs 2.4-L aid",
+        "url": "https://indianexpress.com/article/cities/delhi/delhi-cm-rekha-gupta-launches-vayo-anand-yojana-rs-2-4-lakh-annual-grant-for-senior-citizen-recreation-centres-11022090/",
+        "published_date": "2026-12-26"
+      },
+      "id": "8D",
+      "direction": "down",
+      "row": 7,
+      "col": 8
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "ACT"
+        },
+        {
+          "word": "4A",
+          "guess": "ROUT"
+        },
+        {
+          "word": "7A",
+          "guess": "HOLIDAY"
+        },
+        {
+          "word": "8D",
+          "guess": "AID"
+        },
+        {
+          "word": "1D",
+          "guess": "PATENT"
+        },
+        {
+          "word": "2D",
+          "guess": "VOICE"
+        },
+        {
+          "word": "5D",
+          "guess": "RIFLE"
+        },
+        {
+          "word": "6A",
+          "guess": "NOTICE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "ACT"
+        },
+        {
+          "word": "1D",
+          "guess": "PATENT"
+        },
+        {
+          "word": "2D",
+          "guess": "VOICE"
+        },
+        {
+          "word": "4A",
+          "guess": "ROUT"
+        },
+        {
+          "word": "5D",
+          "guess": "RACKET"
+        },
+        {
+          "word": "6A",
+          "guess": "NOTICE"
+        },
+        {
+          "word": "7A",
+          "guess": "DECEMBER"
+        },
+        {
+          "word": "8D",
+          "guess": "AID"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "PATENT"
+        },
+        {
+          "word": "2D",
+          "guess": "VOICE"
+        },
+        {
+          "word": "3A",
+          "guess": "ACT"
+        },
+        {
+          "word": "4A",
+          "guess": "ROUT"
+        },
+        {
+          "word": "6A",
+          "guess": "NOTICE"
+        },
+        {
+          "word": "5D",
+          "guess": "RACKET"
+        },
+        {
+          "word": "7A",
+          "guess": "DECEMBER"
+        },
+        {
+          "word": "8D",
+          "guess": "AID"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

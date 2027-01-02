@@ -1,0 +1,62 @@
+[
+  {
+    "day": "2026-12-25",
+    "puzzle": "initial-1",
+    "scores": {
+      "sports_fan": 6,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 6
+    },
+    "penalty": 0
+  },
+  {
+    "day": "2026-12-26",
+    "puzzle": "initial-2",
+    "scores": {
+      "sports_fan": 5,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 2
+    },
+    "penalty": 4
+  },
+  {
+    "day": "2027-01-01",
+    "puzzle": "initial-3",
+    "scores": {
+      "sports_fan": 7,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 6
+    },
+    "penalty": 1
+  },
+  {
+    "day": "2026-12-25",
+    "puzzle": "final-1",
+    "scores": {
+      "sports_fan": 6,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 6
+    },
+    "penalty": 0
+  },
+  {
+    "day": "2026-12-26",
+    "puzzle": "final-2",
+    "scores": {
+      "sports_fan": 7,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 5
+    },
+    "penalty": 1
+  },
+  {
+    "day": "2027-01-01",
+    "puzzle": "final-3",
+    "scores": {
+      "sports_fan": 6,
+      "entertainment_fan": 7,
+      "current_affairs_fan": 7
+    },
+    "penalty": 2
+  }
+]
