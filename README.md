@@ -47,7 +47,7 @@ Fetch five recent days of news first. Run this once per date, replacing `YYYY-MM
 Then run all five rounds with one command.
 
 ```powershell
-python run.py train
+.\.venv\Scripts\python.exe run.py train
 ```
 
 Training uses the five latest cached dates when available. Keep evaluation dates out of the training cache.
